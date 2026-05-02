@@ -1,6 +1,8 @@
 from pydantic_ai import Agent 
 from tools.emoji_tools import getEmojiCategories, getEmojiGroups, getAllEmojisForGroup, getSimilarEmojis, queryEmoji
 from prompts.emoji_prompt import EMOJI_SYSTEM_PROMPT
+from dotenv import load_dotenv 
+load_dotenv()
 
 agent = Agent(
     tools = [getEmojiCategories, getEmojiGroups, getAllEmojisForGroup, getSimilarEmojis, queryEmoji],
